@@ -1,0 +1,15 @@
+<div class="container">
+  <h1>Angular Message Display</h1>
+
+  <p>Dennis Franks Jr.</p>
+
+  <label for="message">Message to Display</label>
+
+  <input type="text" id="message" #messageInput>
+
+  <button (click)="displayMessage(messageInput.value)">
+    Display Message
+  </button>
+
+  <h2>{{ message }}</h2>
+</div>
